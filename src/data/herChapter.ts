@@ -54,12 +54,13 @@ const orangA: ExChapter = {
   pin: '2580',
   coverGradient:
     'linear-gradient(135deg, rgba(244,114,182,0.35) 0%, rgba(251,207,232,0.15) 50%, rgba(253,164,175,0.3) 100%)',
- intro: {
-  tagline: 'SATU BAB YANG TIDAK INGIN KULUPAKAN',
-  title: 'Untuk Dianatul Karomah.',                    // ← sebelumnya 'Tentang A.'
-  intro:
-    'Ada cerita yang tidak muat di halaman biasa. Ruang ini bukan untuk semua orang — hanya untuk mereka yang tahu, dan untuk diriku sendiri.',
-},
+  order: 1,
+  intro: {
+    tagline: 'SATU BAB YANG TIDAK INGIN KULUPAKAN',
+    title: 'Untuk A.',
+    intro:
+      'Ada cerita yang tidak muat di halaman biasa. Ruang ini bukan untuk semua orang — hanya untuk mereka yang tahu, dan untuk diriku sendiri.',
+  },
   storySections: [
     {
       id: 'ms-1',
@@ -232,11 +233,11 @@ const orangR: ExChapter = {
     'linear-gradient(135deg, rgba(251,191,36,0.4) 0%, rgba(253,224,71,0.2) 50%, rgba(251,146,60,0.35) 100%)',
   order: 2,
   intro: {
-  tagline: 'SINGKAT, TAPI TERASA LAMA',
-  title: 'Untuk Ela',                    // ← sebelumnya 'Tentang R.'
-  intro:
-    'Ada orang yang datang tanpa aba-aba, pergi tanpa pamit. Tapi jejaknya tinggal di lengan — seperti bekas matahari.',
-},
+    tagline: 'SINGKAT, TAPI TERASA LAMA',
+    title: 'Untuk R.',
+    intro:
+      'Ada orang yang datang tanpa aba-aba, pergi tanpa pamit. Tapi jejaknya tinggal di lengan — seperti bekas matahari.',
+  },
   storySections: [
     {
       id: 'mp-1',
@@ -345,12 +346,12 @@ const orangN: ExChapter = {
   coverGradient:
     'linear-gradient(135deg, rgba(129,140,248,0.4) 0%, rgba(165,180,252,0.2) 50%, rgba(96,165,250,0.35) 100%)',
   order: 3,
-intro: {
-  tagline: 'SETELAH HUJAN BERHENTI',
-  title: 'Untuk Nadin.',                    // ← sebelumnya 'Tentang N.'
-  intro:
-    'Ada orang yang datang seperti hujan — tanpa aba-aba, membasahi segalanya, lalu berhenti tanpa benar-benar pergi. Yang tinggal hanya aroma tanah basah.',
-},
+  intro: {
+    tagline: 'SETELAH HUJAN BERHENTI',
+    title: 'Untuk N.',
+    intro:
+      'Ada orang yang datang seperti hujan — tanpa aba-aba, membasahi segalanya, lalu berhenti tanpa benar-benar pergi. Yang tinggal hanya aroma tanah basah.',
+  },
   storySections: [
     {
       id: 'mh-1',
